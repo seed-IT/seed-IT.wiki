@@ -17,13 +17,14 @@ Cet appareil sera peu encombrant et ne nécessitera que d'un câble d'alimentati
 
 ## Équipe et rôles
 
-Avant de commencer le partage de taches, nous avons fait le test du DISC qui consiste à analyser les type de comportement de chaque membre. Nous trouvons que c'est essentiel de mettre en avant les points forts et essayer même d'améliorer les points faibles des membres de notre groupe.
+Avant de commencer le partage de taches, nous avons fait le test du DISC qui consiste à analyser les type de comportement de chaque membre.
+Nous trouvons que c'est essentiel de mettre en avant les points forts et essayer même d'améliorer les points faibles des membres de notre groupe.
 
-Product Owner Campos Melvin - vert & jaune
+Product Owner Melvin - vert & jaune
 * _Force_ Assidu
 * _Faiblesse_ Forceur
 
-Scrum Master Mirica Constantin - bleu & jaune 
+Scrum Master Constantin - bleu & jaune 
 * _Force_ Organisé
 * _Faiblesse_ Trop cash
 
