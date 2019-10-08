@@ -1,7 +1,7 @@
 Vous trouverez ci-dessous les User Stories pensée pour ce projet.
 Ils servent à retracer ce qu'un utilisateur de notre projet peut potentiellement faire et nous développons notre produit autour de cela comme le veut la méthode Agile.
 
-## User stories
+## User stories lié au site web
 
 * En tant que visiteur du site web (non enregistré), j’ai la possibilité de m’inscrire sur le site pour avoir accès à la plateforme d’échange/vente de graines.
 * En tant que visiteur du site web (enregistré), j’ai la possibilité de voir les offres disponibles dans un certain rayon d’action.
@@ -17,3 +17,9 @@ Ils servent à retracer ce qu'un utilisateur de notre projet peut potentiellemen
 * En tant que visiteur du site web (enregistré et abonnement Premium), j’ai la possibilité d’effectuer 10 échanges de semences par mois.
 * En tant que visiteur du site web (enregistré et abonnement PiMium), j’ai la possibilité d’effectuer un nombre illimité de semences par mois et recevoir l’appareil de suivi de mon potager.
 * En tant que visiteur du site web (enregistré et sous abonnement Premium ou PiMium), j’ai la possibilité d’accéder à des conseils sur les bonnes pratiques à suivre concernant les graines que j’ai ou qui m’intéressent.
+
+## User stories lié à l'appareil de suivi
+
+* En tant qu’utilisateur de l’appareil de suivi de mon patager (enregistré et abonnement PiMium), je n’ai qu’à brancher l’appareil et suivre le mini-tutoriel de première mise en marche pour la configurer.
+* En tant qu’utilisateur de l’appareil de suivi de mon potager (enregistré et abonnement PiMium), j’ai la possibilité de suivre les données de l’appareil via le site web.
+* En tant qu’utilisateur de l’appareil de suivi de mon potager (enregistré et abonnement PiMium), j’ai la possibilité de prendre contact avec le support de seed-IT en cas de problème technique.
