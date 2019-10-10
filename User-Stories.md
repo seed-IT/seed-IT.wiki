@@ -16,7 +16,7 @@ _Les User Stories ont un numéro d'ordre de priorité où 1 est le plus importan
 | 7 | En tant que visiteur du site web (enregistré), j’ai la possibilité de demander une copie de toutes les informations de mon compte. |
 | 8 | En tant que visiteur du site web (enregistré), j’ai la possibilité de souscrire à l’abonnement premium, PiMium ou de résilier mon abonnement pour revenir à l’offre gratuite. |
 | 9 | En tant que visiteur du site web (enregistré et gratuit), j’ai la possibilité d’effectuer 3 échanges de semences par mois. |
-| 10 | En tant que visiteur du site web (enregistré et abonnement Premium), j’ai la possibilité d’effectuer 20 échanges de semences par mois. |
+| 10 | En tant que visiteur du site web (enregistré et abonnement Premium), j’ai la possibilité d’effectuer 10 échanges de semences par mois. |
 | 11 | En tant que visiteur du site web (enregistré et abonnement PiMium), j’ai la possibilité d’effectuer un nombre illimité de semences par mois et recevoir l’appareil de suivi de mon potager. |
 | 12 | En tant que visiteur du site web (enregistré), j’ai la possibilité de voir les offres disponibles dans un certain rayon d’action. |
 | 13 | En tant que visiteur du site web (enregistré), j’ai la possibilité de filtrer les offres en fonction de différentes catégories : fleur ou plante, fruit ou légume, note moyenne ou nombre d'avis. |
