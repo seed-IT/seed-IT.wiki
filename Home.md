@@ -29,8 +29,8 @@ Scrum Master Constantin - bleu & jaune
 * _Faiblesse_ Trop cash
 
 Antoine - Vert & Jaune & Rouge
-* _Force_ Versatile
-* _Faiblesse_ 
+* _Force_ Perfectionniste
+* _Faiblesse_ Indécis
 
 Filipp - Vert - Jaune
 * _Force_ A l'écoute
