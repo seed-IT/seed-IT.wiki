@@ -14,7 +14,7 @@ _Les User Stories ont un numéro d'ordre de priorité où 1 est le plus importan
 | 5 | En tant que visiteur du site web (enregistré), j’ai la possibilité de prendre contact avec les membres afin de demander des détails quant à l’offre qu’ils proposent. |
 | 6 | En tant que visiteur du site web (enregistré), j’ai la possibilité de demander la suppression intégrale de mon compte comme la loi RGPD me le permet. |
 | 7 | En tant que visiteur du site web (enregistré), j’ai la possibilité de demander une copie de toutes les informations de mon compte. |
-| 8 | En tant que visiteur du site web (enregistré), j’ai la possibilité de souscrire à l’abonnement premium, PiMium ou de résilier mon abonnement pour revenir à l’offre gratuite. |
+| 8 | En tant que visiteur du site web (enregistré), j’ai la possibilité de souscrire à l’abonnement Tulipe, Rose ou de résilier mon abonnement pour revenir à l’offre gratuite. |
 | 9 | En tant que visiteur du site web (enregistré et gratuit), j’ai la possibilité d’effectuer 3 échanges de semences par mois. |
 | 10 | En tant que visiteur du site web (enregistré et abonnement Tulipe), j’ai la possibilité d’effectuer 10 échanges de semences par mois. |
 | 11 | En tant que visiteur du site web (enregistré et abonnement Rose), j’ai la possibilité d’effectuer un nombre illimité de semences par mois et recevoir l’appareil de suivi de mon potager. |
